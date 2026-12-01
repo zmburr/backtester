@@ -1,0 +1,122 @@
+{
+ "date": "2026-12-01",
+ "session": "morning",
+ "source": "market_breadth",
+ "basis": "official open",
+ "n": 2,
+ "n_etf": 1,
+ "state": "normal",
+ "candidates": 15,
+ "priced": 15,
+ "live": {
+  "n": 2,
+  "n_etf": 1,
+  "state": "normal",
+  "band": null,
+  "basis": "open",
+  "asof": "2026-12-01T15:45:01-05:00",
+  "names": [
+   "AXTQ",
+   "BEZ",
+   "JAGX",
+   "UVXY"
+  ],
+  "relaxed": [
+   "GMM",
+   "SOXS"
+  ],
+  "trillium": 6,
+  "pushed": null
+ },
+ "generated_at": "2026-12-01T17:46:41-05:00",
+ "signals": [
+  {
+   "ticker": "AXTQ",
+   "bucket": "bounce",
+   "cap": "Small",
+   "setup": "GapFade_strongstock",
+   "recommendation": "STRICT",
+   "score": 4,
+   "counted": false,
+   "etf": true,
+   "metrics": {
+    "atr_pct": 0.49481928595915564,
+    "gap_pct": -0.08930407953376758,
+    "pct_change_3": -0.33719609179731874,
+    "prior_day_range_atr": 0.3256158749529257,
+    "prior_day_rvol": 1.4529916932795461,
+    "selloff_total_pct": -0.44972646670439537,
+    "pct_off_30d_high": -0.5703052497296915,
+    "pct_off_52wk_high": -0.5705241460541813,
+    "prior_close": 29.17,
+    "open": 26.565
+   }
+  },
+  {
+   "ticker": "BEZ",
+   "bucket": "bounce",
+   "cap": "Small",
+   "setup": "GapFade_weakstock",
+   "recommendation": "STRICT",
+   "score": 5,
+   "counted": false,
+   "etf": true,
+   "metrics": {
+    "atr_pct": 0.42559059987631415,
+    "gap_pct": -0.183982683982684,
+    "pct_change_3": -0.45647058823529413,
+    "prior_day_range_atr": 1.2384114621174696,
+    "prior_day_rvol": 1.5024106134243222,
+    "selloff_total_pct": -0.3823529411764706,
+    "pct_off_30d_high": -0.5940246045694201,
+    "pct_off_52wk_high": -0.9849315068493151,
+    "prior_close": 4.62,
+    "open": 3.77
+   }
+  },
+  {
+   "ticker": "JAGX",
+   "bucket": "bounce",
+   "cap": "Small",
+   "setup": "GapFade_weakstock",
+   "recommendation": "STRICT",
+   "score": 5,
+   "counted": true,
+   "etf": false,
+   "metrics": {
+    "atr_pct": 0.35083101723179544,
+    "gap_pct": -0.014267185473411196,
+    "pct_change_3": -0.4118993135011441,
+    "prior_day_range_atr": 1.6044913081251797,
+    "prior_day_rvol": 0.3065156029118153,
+    "selloff_total_pct": -0.4555084745762712,
+    "pct_off_30d_high": -0.9071056357119192,
+    "pct_off_52wk_high": -0.9994090255820639,
+    "prior_close": 7.71,
+    "open": 7.6
+   }
+  },
+  {
+   "ticker": "UVXY",
+   "bucket": "bounce",
+   "cap": "ETF",
+   "setup": "GapFade_weakstock",
+   "recommendation": "STRICT",
+   "score": 5,
+   "counted": true,
+   "etf": true,
+   "metrics": {
+    "atr_pct": 0.18360380217660838,
+    "gap_pct": -0.04098360655737695,
+    "pct_change_3": -0.19674670797831145,
+    "prior_day_range_atr": 0.4837520070829399,
+    "prior_day_rvol": 0.2930604035537895,
+    "selloff_total_pct": -0.15104379860826858,
+    "pct_off_30d_high": -0.36282642089093703,
+    "pct_off_52wk_high": -0.6683192067807453,
+    "prior_close": 20.74,
+    "open": 19.89
+   }
+  }
+ ]
+}
