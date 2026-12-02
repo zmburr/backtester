@@ -343,5 +343,11 @@
  "AXTQ": "ETF",
  "LVWR": "Small",
  "JAGX": "Micro",
- "UVIX": "ETF"
+ "UVIX": "ETF",
+ "SMMT": "Medium",
+ "PRAX": "Medium",
+ "LNG": "Medium",
+ "WMB": "Medium",
+ "SN": "Medium",
+ "PWR": "Medium"
 }
