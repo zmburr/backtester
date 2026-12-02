@@ -1,5 +1,5 @@
 {
- "built": "2026-12-01",
+ "built": "2026-12-02",
  "unit": "R per name-day under the live rules (first entry + one re-entry after a stop-out), when the rules entered; entry_* = each single entry",
  "sources": {
   "study": "2022-01-03..2026-06-30",
@@ -16,16 +16,16 @@
  },
  "states": {
   "normal": {
-   "n": 844,
-   "mean_r": 0.131,
+   "n": 846,
+   "mean_r": 0.126,
    "median_r": -1.0,
    "win": 0.387,
-   "entry_n": 1348,
-   "entry_mean_r": 0.082,
-   "entry_win": 0.267,
+   "entry_n": 1352,
+   "entry_mean_r": 0.079,
+   "entry_win": 0.266,
    "days": 1176,
-   "day_mean_r": 0.241,
-   "traded_days": 510,
+   "day_mean_r": 0.237,
+   "traded_days": 511,
    "pos_days": 203,
    "by_score": {
     "4": {
@@ -38,13 +38,13 @@
      "entry_win": 0.273
     },
     "5": {
-     "n": 233,
-     "mean_r": 0.076,
+     "n": 235,
+     "mean_r": 0.058,
      "median_r": -1.0,
-     "win": 0.373,
-     "entry_n": 384,
-     "entry_mean_r": 0.046,
-     "entry_win": 0.25
+     "win": 0.37,
+     "entry_n": 388,
+     "entry_mean_r": 0.035,
+     "entry_win": 0.247
     },
     "6": {
      "n": 46,
@@ -66,16 +66,16 @@
     }
    },
    "since_study": {
-    "n": 111,
-    "mean_r": 0.072,
-    "median_r": -1.0,
-    "win": 0.396,
-    "entry_n": 181,
-    "entry_mean_r": 0.044,
-    "entry_win": 0.249,
+    "n": 113,
+    "mean_r": 0.036,
+    "median_r": -1.089,
+    "win": 0.389,
+    "entry_n": 185,
+    "entry_mean_r": 0.022,
+    "entry_win": 0.243,
     "days": 96,
-    "day_mean_r": 0.373,
-    "traded_days": 55,
+    "day_mean_r": 0.331,
+    "traded_days": 56,
     "pos_days": 19,
     "since": "2026-07-01"
    }
