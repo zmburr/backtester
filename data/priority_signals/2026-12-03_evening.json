@@ -1,0 +1,424 @@
+{
+  "date": "2026-12-03",
+  "session": "evening",
+  "generated_at": "2026-12-03T15:16:05.471930",
+  "go_count": 1,
+  "caution_count": 1,
+  "signals": [
+    {
+      "ticker": "CRWD",
+      "bucket": "reversal",
+      "cap": "Large",
+      "recommendation": "GO",
+      "score": "5/5",
+      "metrics": {
+        "pct_from_9ema": 0.197383,
+        "pct_change_3": 0.101519,
+        "gap_pct": 0.140993,
+        "prior_day_range_atr": 1.120178,
+        "atr_pct": 0.056411,
+        "prior_day_rvol": 0.913531,
+        "premarket_rvol": 0.153968
+      },
+      "decision_evidence": {
+        "schema_version": 1,
+        "producer": "priority_report",
+        "evaluated_at": "2026-12-03T15:15:31.241519-05:00",
+        "scorer_timestamp": null,
+        "ticker": "CRWD",
+        "bucket": "reversal",
+        "cap": "Large",
+        "setup_profile": "generic_reversal_pretrade",
+        "rule_version": "ad3a1c7356a56965445d34134ccfb5db533c73ddf6c09dee5f1ecc6286e25c01",
+        "rule_files": {
+          "scripts/generate_report.py": "a10a758abc5cf250cfbe9b0965bf75cd529e63a5371e4f684b74a7837d4da408",
+          "analyzers/reversal_scorer.py": "208c8c9259f2e0c8b4ef670961b9347ed846c953927b17a9407fd9a4e2a92125",
+          "data/reversal_data.csv": "05acbedc23c6ad8bcb326e9ef5a33cc7350cbc72c798d0ef20edd2943f28c451"
+        },
+        "status": "scored",
+        "score": 5,
+        "max_score": 5,
+        "recommendation": "GO",
+        "inputs": {
+          "pct_from_9ema": 0.19738341056938016,
+          "gap_pct": 0.14099268547544416,
+          "prior_day_range_atr": 1.1201784503319732,
+          "atr_pct": 0.05641109908929275,
+          "pct_change_3": 0.10151933701657465,
+          "close_3_ago": 217.2,
+          "pct_change_30": 0.05224963715529751,
+          "pct_from_200mav": 0.5136233447841938,
+          "breaks_fifty_two_wk": false,
+          "pct_to_52wk_high": -0.1663469690048325,
+          "prior_close": 239.25,
+          "ema_9": 227.98253056653866,
+          "prior_day_rvol": 0.9135311987855737,
+          "premarket_rvol": 0.15396794560209087
+        },
+        "classification": {},
+        "criteria": [
+          {
+            "name": "9EMA Distance",
+            "key": "pct_from_9ema",
+            "passed": true,
+            "threshold": 0.08,
+            "actual": 0.19738341056938016,
+            "operator": ">=",
+            "input_present": true
+          },
+          {
+            "name": "Range (ATR)",
+            "key": "prior_day_range_atr",
+            "passed": true,
+            "threshold": 0.8,
+            "actual": 1.1201784503319732,
+            "operator": ">=",
+            "input_present": true
+          },
+          {
+            "name": "3-Day Run-Up",
+            "key": "pct_change_3",
+            "passed": true,
+            "threshold": 0.05,
+            "actual": 0.10151933701657465,
+            "operator": ">=",
+            "input_present": true
+          },
+          {
+            "name": "Gap Up",
+            "key": "gap_pct",
+            "passed": true,
+            "threshold": 0.01,
+            "actual": 0.14099268547544416,
+            "operator": ">=",
+            "input_present": true
+          },
+          {
+            "name": "Vol Signal",
+            "key": "vol_signal",
+            "passed": true,
+            "threshold": 1.25,
+            "actual": 0.9135311987855737,
+            "display_actual": "Prior: 0.9x | PM: 0.15x",
+            "display_threshold": "1.2x / 0.05x",
+            "operator": "any",
+            "input_present": true,
+            "alternatives": [
+              {
+                "key": "prior_day_rvol",
+                "operator": ">=",
+                "threshold": 1.25,
+                "actual": 0.9135311987855737
+              },
+              {
+                "key": "premarket_rvol",
+                "operator": ">=",
+                "threshold": 0.05,
+                "actual": 0.15396794560209087
+              }
+            ]
+          }
+        ],
+        "gates": {
+          "range_gate_passed": true,
+          "momentum_pctile_passed": true,
+          "momentum_pctile_3": 16.7,
+          "archetype_passed": true,
+          "archetype_detail": {
+            "breaks_fifty_two_wk": false,
+            "pct_from_200mav": 0.5136233447841938,
+            "pct_change_30": 0.05224963715529751,
+            "passed_by_52wk": false,
+            "passed_by_200mav": true,
+            "passed_by_30d": false,
+            "threshold_200mav": 0.5,
+            "threshold_30d": 0.3
+          }
+        },
+        "decision_id": "8f8c233b3da317a7302a3048aac843c6a6cee2925b1e184500ef6fe043073f36"
+      },
+      "intensity": 20.0,
+      "high_edge": false,
+      "archetype_passed": true,
+      "archetype_detail": {
+        "breaks_fifty_two_wk": false,
+        "pct_from_200mav": 0.5136233447841938,
+        "pct_change_30": 0.05224963715529751,
+        "passed_by_52wk": false,
+        "passed_by_200mav": true,
+        "passed_by_30d": false,
+        "threshold_200mav": 0.5,
+        "threshold_30d": 0.3
+      },
+      "setup_type": "2DBreakoutIB",
+      "setup_match": "2DBreakoutIB (conf 203%)",
+      "odds": {
+        "n": 402,
+        "p_fade": 0.5199,
+        "p_fade5": 0.194,
+        "p_close_low": 0.2662,
+        "med_return": -0.0028,
+        "base_p_fade5": 0.0853,
+        "bucket": "score 5-6 \u00b7 Large"
+      },
+      "analogs": {
+        "comps": [
+          {
+            "ticker": "AMD",
+            "date": "2024-01-18",
+            "open_low_pct": -0.048,
+            "open_close_pct": -0.0212,
+            "distance": 4.76
+          },
+          {
+            "ticker": "SMCI",
+            "date": "2024-02-12",
+            "open_low_pct": -0.0214,
+            "open_close_pct": 0.0153,
+            "distance": 4.9902
+          },
+          {
+            "ticker": "NVDA",
+            "date": "2024-06-20",
+            "open_low_pct": -0.0735,
+            "open_close_pct": -0.0645,
+            "distance": 5.0447
+          },
+          {
+            "ticker": "AMD",
+            "date": "2024-01-25",
+            "open_low_pct": -0.0315,
+            "open_close_pct": -0.0168,
+            "distance": 5.0758
+          },
+          {
+            "ticker": "NVDA",
+            "date": "2024-03-08",
+            "open_low_pct": -0.0907,
+            "open_close_pct": -0.08,
+            "distance": 5.0983
+          }
+        ],
+        "n": 5,
+        "med_open_low": -0.048,
+        "med_open_close": -0.0212
+      }
+    },
+    {
+      "ticker": "IBIT",
+      "bucket": "bounce",
+      "cap": "ETF",
+      "recommendation": "CAUTION",
+      "score": "4/6",
+      "metrics": {
+        "selloff_total_pct": -0.164697,
+        "pct_off_30d_high": -0.397025,
+        "gap_pct": -0.115214,
+        "pct_change_3": -0.119532,
+        "prior_day_range_atr": 0.324705,
+        "pct_off_52wk_high": -0.560633,
+        "atr_pct": 0.059501
+      },
+      "decision_evidence": {
+        "schema_version": 1,
+        "producer": "priority_report",
+        "evaluated_at": "2026-12-03T15:15:44.223663-05:00",
+        "scorer_timestamp": "2026-12-03 15:15:44",
+        "ticker": "IBIT",
+        "bucket": "bounce",
+        "cap": "ETF",
+        "setup_profile": "GapFade_weakstock",
+        "rule_version": "7e81840e8e77fcd4978716c1a468a7e2e060eeeca4d38717316f49f6568f3b33",
+        "rule_files": {
+          "analyzers/bounce_scorer.py": "37a3fbb0a4a122ad9635ae14c8930e75cfa6867a705bf75c0d96dfbc9e6e5048"
+        },
+        "status": "scored",
+        "score": 4,
+        "max_score": 6,
+        "recommendation": "CAUTION",
+        "inputs": {
+          "current_price": 28.985,
+          "pct_from_200mav": -0.2878881405797502,
+          "pct_change_30": -0.39412625418060204,
+          "pct_change_3": -0.11953219927095997,
+          "pct_change_15": -0.31380208333333337,
+          "pct_off_52wk_high": -0.5606329553326592,
+          "consecutive_down_days": 4,
+          "selloff_start_open": 34.7,
+          "selloff_total_pct": -0.16469740634005772,
+          "high_30d": 48.07,
+          "pct_off_30d_high": -0.39702517162471396,
+          "closed_outside_lower_band": true,
+          "bollinger_width": 0.4380021265680556,
+          "prior_day_close_vs_low_pct": 0.4553571428571387,
+          "day_of_range_pct": 0.32470490784841327,
+          "prior_day_range_atr": 0.32470490784841327,
+          "atr_pct": 0.059501219842775774,
+          "prior_day_rvol": 0.9440785459471108,
+          "premarket_rvol": 0.860081512828446,
+          "gap_pct": -0.11521352313167255,
+          "prior_close": 33.72
+        },
+        "classification": {
+          "pct_from_200mav": -0.2878881405797502,
+          "signals": [
+            "Below 200MA by 29% -> WEAK"
+          ],
+          "classification": "GapFade_weakstock"
+        },
+        "criteria": [
+          {
+            "key": "selloff_total_pct",
+            "description": "Deep selloff >= 15%",
+            "operator": "<=",
+            "threshold": -0.15,
+            "actual": -0.16469740634005772,
+            "input_present": true,
+            "passed": true
+          },
+          {
+            "key": "pct_off_30d_high",
+            "description": "Discount from 30d high >= 30%",
+            "operator": "<=",
+            "threshold": -0.3,
+            "actual": -0.39702517162471396,
+            "input_present": true,
+            "passed": true
+          },
+          {
+            "key": "gap_pct",
+            "description": "Gap down >= 4%",
+            "operator": "<=",
+            "threshold": -0.04,
+            "actual": -0.11521352313167255,
+            "input_present": true,
+            "passed": true
+          },
+          {
+            "key": "prior_day_range_atr",
+            "description": "Prior day range >= 1.0x ATR",
+            "operator": ">=",
+            "threshold": 1.0,
+            "actual": 0.32470490784841327,
+            "input_present": true,
+            "passed": false
+          },
+          {
+            "key": "pct_change_3",
+            "description": "3-day momentum crash >= 15%",
+            "operator": "<=",
+            "threshold": -0.15,
+            "actual": -0.11953219927095997,
+            "input_present": true,
+            "passed": false
+          },
+          {
+            "key": "pct_off_52wk_high",
+            "description": "Discount from 52wk high >= 34%",
+            "operator": "<=",
+            "threshold": -0.34,
+            "actual": -0.5606329553326592,
+            "input_present": true,
+            "passed": true
+          }
+        ],
+        "gates": {},
+        "decision_id": "73b2c515555a474e66f32e0c176b80eb9fe085fb808bac824660ca2ec870db3c"
+      },
+      "intensity": 29.3,
+      "high_edge": false,
+      "analogs": {
+        "comps": [
+          {
+            "ticker": "NVDA",
+            "date": "2025-04-07",
+            "open_high_pct": 0.1634,
+            "open_low_pct": -0.0096,
+            "open_close_pct": 0.1164,
+            "time_of_low_bucket": 1,
+            "distance": 1.1191
+          },
+          {
+            "ticker": "DRAM",
+            "date": "2026-07-28",
+            "open_high_pct": 0.0125,
+            "open_low_pct": -0.0451,
+            "open_close_pct": -0.0103,
+            "time_of_low_bucket": 2,
+            "distance": 1.4546
+          },
+          {
+            "ticker": "ARKK",
+            "date": "2025-04-07",
+            "open_high_pct": 0.143,
+            "open_low_pct": -0.0166,
+            "open_close_pct": 0.078,
+            "time_of_low_bucket": 1,
+            "distance": 1.4689
+          },
+          {
+            "ticker": "DRAM",
+            "date": "2026-07-17",
+            "open_high_pct": 0.1118,
+            "open_low_pct": -0.024,
+            "open_close_pct": 0.058,
+            "time_of_low_bucket": 1,
+            "distance": 1.6016
+          },
+          {
+            "ticker": "SMH",
+            "date": "2025-04-07",
+            "open_high_pct": 0.123,
+            "open_low_pct": -0.0195,
+            "open_close_pct": 0.0658,
+            "time_of_low_bucket": 1,
+            "distance": 1.7865
+          }
+        ],
+        "n": 5,
+        "med_open_high": 0.123,
+        "med_open_low": -0.0195,
+        "med_open_close": 0.0658,
+        "n_low_by_10": 4
+      },
+      "odds": {
+        "n": 854,
+        "p_green": 0.5351,
+        "p_bounce5": 0.5913,
+        "med_return": 0.0068,
+        "base_p_bounce5": 0.1058,
+        "bucket": "score 4-4"
+      },
+      "mid_bb": 37.5155
+    }
+  ],
+  "cluster_signal": {
+    "level": null,
+    "bounce_open": 1,
+    "total_open": 2
+  },
+  "bounce_cohort": {
+    "n": 103,
+    "low_by_10_pct": 0.7573,
+    "low_by_10_med_open_close": 0.0985,
+    "low_after_10_med_open_close": -0.0216,
+    "vol15_q25": 0.1201,
+    "vol15_med": 0.1824,
+    "vol15_q75": 0.285,
+    "analog_stats": {
+      "generated": "2026-07-06T17:17:37",
+      "n": 90,
+      "med_corr_full": 0.638,
+      "med_corr_am": 0.734,
+      "in_band_11_n": 57,
+      "in_band_11_p_green": 0.895,
+      "in_band_11_med_close": 8.55,
+      "out_band_11_p_green": 0.727,
+      "out_band_11_med_close": 7.63,
+      "exit_rate": 0.411,
+      "below_band_med_drift": 2.61,
+      "exit_p_green": 0.676,
+      "nonexit_p_green": 0.943
+    }
+  }
+}
