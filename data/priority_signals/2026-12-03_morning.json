@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-03",
+  "session": "morning",
+  "generated_at": "2026-12-03T05:45:57.269931",
+  "go_count": 0,
+  "caution_count": 0,
+  "signals": [],
+  "cluster_signal": {
+    "level": null,
+    "bounce_open": 0,
+    "total_open": 0
+  }
+}
