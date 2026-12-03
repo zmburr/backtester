@@ -349,5 +349,16 @@
  "LNG": "Medium",
  "WMB": "Medium",
  "SN": "Medium",
- "PWR": "Medium"
+ "PWR": "Medium",
+ "BNAI": "Micro",
+ "POAS": "Micro",
+ "VSXY": "Medium",
+ "BIIB": "Medium",
+ "ARGX": "Medium",
+ "NTSK": "Medium",
+ "IBM": "Large",
+ "BUG": "ETF",
+ "LSCC": "Medium",
+ "CIBR": "ETF",
+ "CRS": "Medium"
 }
