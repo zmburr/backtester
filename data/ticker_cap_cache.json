@@ -360,5 +360,13 @@
  "BUG": "ETF",
  "LSCC": "Medium",
  "CIBR": "ETF",
- "CRS": "Medium"
+ "CRS": "Medium",
+ "AKAN": "Micro",
+ "BITU": "ETF",
+ "BITX": "ETF",
+ "S": "Medium",
+ "FFIV": "Medium",
+ "AKAM": "Medium",
+ "MSTZ": "ETF",
+ "NET": "Large"
 }

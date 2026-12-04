@@ -1,0 +1,98 @@
+{
+ "date": "2026-12-04",
+ "session": "morning",
+ "source": "market_breadth",
+ "basis": "official open",
+ "n": 0,
+ "n_etf": 0,
+ "state": "normal",
+ "candidates": 17,
+ "priced": 17,
+ "live": {
+  "n": 0,
+  "n_etf": 0,
+  "state": "normal",
+  "band": null,
+  "basis": "open",
+  "asof": "2026-12-04T15:45:01-05:00",
+  "names": [
+   "OMH",
+   "POAS"
+  ],
+  "relaxed": [
+   "GMM",
+   "IBIT"
+  ],
+  "trillium": 4,
+  "pushed": null
+ },
+ "generated_at": "2026-12-04T17:46:39-05:00",
+ "signals": [
+  {
+   "ticker": "GMM",
+   "bucket": "bounce",
+   "cap": "Small",
+   "setup": "GapFade_weakstock",
+   "recommendation": "STRICT",
+   "score": 4,
+   "counted": false,
+   "etf": false,
+   "metrics": {
+    "atr_pct": 0.5747706422018348,
+    "gap_pct": -0.09165137614678907,
+    "pct_change_3": -0.1925925925925926,
+    "prior_day_range_atr": 0.27294493216280935,
+    "prior_day_rvol": 0.06968687186646669,
+    "selloff_total_pct": -0.3473053892215568,
+    "pct_off_30d_high": -0.7733887733887734,
+    "pct_off_52wk_high": -0.9882162162162161,
+    "prior_close": 1.09,
+    "open": 0.9901
+   }
+  },
+  {
+   "ticker": "OMH",
+   "bucket": "bounce",
+   "cap": "Small",
+   "setup": "GapFade_weakstock",
+   "recommendation": "STRICT",
+   "score": 4,
+   "counted": false,
+   "etf": false,
+   "metrics": {
+    "atr_pct": 0.7285714285714286,
+    "gap_pct": -0.00946372239747628,
+    "pct_change_3": -0.7174688057040999,
+    "prior_day_range_atr": 0.5975134533308591,
+    "prior_day_rvol": 0.9771173868720702,
+    "selloff_total_pct": -0.6842629482071713,
+    "pct_off_30d_high": -0.9664904862579281,
+    "pct_off_52wk_high": -0.9710502283105023,
+    "prior_close": 3.17,
+    "open": 3.14
+   }
+  },
+  {
+   "ticker": "POAS",
+   "bucket": "bounce",
+   "cap": "Small",
+   "setup": "GapFade_weakstock",
+   "recommendation": "STRICT",
+   "score": 5,
+   "counted": false,
+   "etf": false,
+   "metrics": {
+    "atr_pct": 0.5576084990958408,
+    "gap_pct": -0.18354430379746836,
+    "pct_change_3": -0.3923076923076923,
+    "prior_day_range_atr": 0.681027703234071,
+    "prior_day_rvol": 0.018417794819424658,
+    "selloff_total_pct": -0.43571428571428567,
+    "pct_off_30d_high": -0.7178571428571429,
+    "pct_off_52wk_high": -0.9857561415370746,
+    "prior_close": 1.58,
+    "open": 1.29
+   }
+  }
+ ]
+}
