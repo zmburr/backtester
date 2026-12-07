@@ -1,0 +1,169 @@
+{
+ "date": "2026-12-07",
+ "session": "morning",
+ "source": "market_breadth",
+ "basis": "official open",
+ "n": 4,
+ "n_etf": 4,
+ "state": "normal",
+ "candidates": 24,
+ "priced": 24,
+ "live": {
+  "n": 4,
+  "n_etf": 4,
+  "state": "normal",
+  "band": null,
+  "basis": "open",
+  "asof": "2026-12-07T15:45:01-05:00",
+  "names": [
+   "BITU",
+   "BITX",
+   "IBIT",
+   "MSTU",
+   "MSTX",
+   "NVDL"
+  ],
+  "relaxed": [
+   "ETHE",
+   "NVDU",
+   "SOLT"
+  ],
+  "trillium": 10,
+  "pushed": null
+ },
+ "generated_at": "2026-12-07T17:46:36-05:00",
+ "signals": [
+  {
+   "ticker": "BITU",
+   "bucket": "bounce",
+   "cap": "Small",
+   "setup": "GapFade_weakstock",
+   "recommendation": "STRICT",
+   "score": 6,
+   "counted": false,
+   "etf": true,
+   "metrics": {
+    "atr_pct": 0.18396308523409363,
+    "gap_pct": -0.09768907563025207,
+    "pct_change_3": -0.3470507544581619,
+    "prior_day_range_atr": 1.0335010971262637,
+    "prior_day_rvol": 2.816527005407215,
+    "selloff_total_pct": -0.343448275862069,
+    "pct_off_30d_high": -0.6696738376127689,
+    "pct_off_52wk_high": -0.9260869565217391,
+    "prior_close": 4.76,
+    "open": 4.295
+   }
+  },
+  {
+   "ticker": "BITX",
+   "bucket": "bounce",
+   "cap": "Small",
+   "setup": "GapFade_weakstock",
+   "recommendation": "STRICT",
+   "score": 6,
+   "counted": true,
+   "etf": true,
+   "metrics": {
+    "atr_pct": 0.18438659554730982,
+    "gap_pct": -0.09090909090909098,
+    "pct_change_3": -0.3481481481481481,
+    "prior_day_range_atr": 1.111442316762569,
+    "prior_day_rvol": 3.2074965294779076,
+    "selloff_total_pct": -0.3425827107790821,
+    "pct_off_30d_high": -0.6686640059382295,
+    "pct_off_52wk_high": -0.9080871381677111,
+    "prior_close": 6.16,
+    "open": 5.6
+   }
+  },
+  {
+   "ticker": "IBIT",
+   "bucket": "bounce",
+   "cap": "ETF",
+   "setup": "GapFade_weakstock",
+   "recommendation": "STRICT",
+   "score": 6,
+   "counted": true,
+   "etf": true,
+   "metrics": {
+    "atr_pct": 0.07246564687581017,
+    "gap_pct": -0.0477313974591652,
+    "pct_change_3": -0.18297746144721228,
+    "prior_day_range_atr": 1.319706618962435,
+    "prior_day_rvol": 2.0874234795367395,
+    "selloff_total_pct": -0.1803034811068134,
+    "pct_off_30d_high": -0.40631397478719966,
+    "pct_off_52wk_high": -0.6164021164021164,
+    "prior_close": 27.55,
+    "open": 26.235
+   }
+  },
+  {
+   "ticker": "MSTU",
+   "bucket": "bounce",
+   "cap": "Small",
+   "setup": "GapFade_weakstock",
+   "recommendation": "STRICT",
+   "score": 4,
+   "counted": true,
+   "etf": true,
+   "metrics": {
+    "atr_pct": 0.3738701983429576,
+    "gap_pct": -0.012302284710017623,
+    "pct_change_3": -0.43996062992125984,
+    "prior_day_range_atr": 0.6604549651641065,
+    "prior_day_rvol": 3.0189568508000733,
+    "selloff_total_pct": -0.4349553128103277,
+    "pct_off_30d_high": -0.8470430107526882,
+    "pct_off_52wk_high": -0.9903722504230118,
+    "prior_close": 5.69,
+    "open": 5.62
+   }
+  },
+  {
+   "ticker": "MSTX",
+   "bucket": "bounce",
+   "cap": "Small",
+   "setup": "GapFade_weakstock",
+   "recommendation": "STRICT",
+   "score": 4,
+   "counted": false,
+   "etf": true,
+   "metrics": {
+    "atr_pct": 0.37366243794815224,
+    "gap_pct": -0.015444015444015458,
+    "pct_change_3": -0.4369565217391304,
+    "prior_day_range_atr": 0.6664698501734446,
+    "prior_day_rvol": 2.5690121770809844,
+    "selloff_total_pct": -0.4295154185022027,
+    "pct_off_30d_high": -0.8482718219097832,
+    "pct_off_52wk_high": -0.9904604051565379,
+    "prior_close": 2.59,
+    "open": 2.55
+   }
+  },
+  {
+   "ticker": "NVDL",
+   "bucket": "bounce",
+   "cap": "Large",
+   "setup": "GapFade_weakstock",
+   "recommendation": "STRICT",
+   "score": 4,
+   "counted": true,
+   "etf": true,
+   "metrics": {
+    "atr_pct": 0.20895262768319764,
+    "gap_pct": -0.12953367875647667,
+    "pct_change_3": -0.17344753747323338,
+    "prior_day_range_atr": 0.3471545723445331,
+    "prior_day_rvol": 0.9473308451572177,
+    "selloff_total_pct": -0.18622628250175688,
+    "pct_off_30d_high": -0.6542251418333832,
+    "pct_off_52wk_high": -0.7323984997677552,
+    "prior_close": 11.58,
+    "open": 10.08
+   }
+  }
+ ]
+}
