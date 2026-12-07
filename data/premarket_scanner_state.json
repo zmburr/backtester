@@ -1,7 +1,7 @@
 {
- "date": "2026-12-04",
+ "date": "2026-12-07",
  "alerted": {
-  "IBIT": 6
+  "IBIT": 5
  },
- "brief_sent": true
+ "brief_sent": false
 }
