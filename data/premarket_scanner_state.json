@@ -1,8 +1,5 @@
 {
- "date": "2026-12-07",
- "alerted": {
-  "IBIT": 6,
-  "SOXL": 5
- },
- "brief_sent": true
+ "date": "2026-12-08",
+ "alerted": {},
+ "brief_sent": false
 }
