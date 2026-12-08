@@ -372,5 +372,6 @@
  "MSTX": "ETF",
  "NVDL": "ETF",
  "VGAS": "Micro",
- "SITM": "Medium"
+ "SITM": "Medium",
+ "QXL": "Micro"
 }

@@ -1,0 +1,105 @@
+{
+ "date": "2026-12-08",
+ "session": "morning",
+ "source": "market_breadth",
+ "basis": "official open",
+ "n": 1,
+ "n_etf": 1,
+ "state": "normal",
+ "candidates": 55,
+ "priced": 54,
+ "live": {
+  "n": 1,
+  "n_etf": 1,
+  "state": "normal",
+  "band": null,
+  "basis": "open",
+  "asof": "2026-12-08T15:45:01-05:00",
+  "names": [
+   "AKAN",
+   "NVDL",
+   "VGAS"
+  ],
+  "relaxed": [
+   "ASST",
+   "BITU",
+   "BITX",
+   "IBIT",
+   "INV",
+   "IRE",
+   "QNT",
+   "WHR"
+  ],
+  "trillium": 11,
+  "pushed": null
+ },
+ "generated_at": "2026-12-08T17:46:33-05:00",
+ "signals": [
+  {
+   "ticker": "AKAN",
+   "bucket": "bounce",
+   "cap": "Small",
+   "setup": "GapFade_weakstock",
+   "recommendation": "STRICT",
+   "score": 4,
+   "counted": false,
+   "etf": false,
+   "metrics": {
+    "atr_pct": 0.6897540431266848,
+    "gap_pct": -0.03773584905660381,
+    "pct_change_3": -0.3116883116883117,
+    "prior_day_range_atr": 0.20857858821115766,
+    "prior_day_rvol": 0.0423607421710515,
+    "selloff_total_pct": -0.5361050328227571,
+    "pct_off_30d_high": -0.6868537666174298,
+    "pct_off_52wk_high": -0.9898576725272097,
+    "prior_close": 2.12,
+    "open": 2.04
+   }
+  },
+  {
+   "ticker": "NVDL",
+   "bucket": "bounce",
+   "cap": "Large",
+   "setup": "GapFade_weakstock",
+   "recommendation": "STRICT",
+   "score": 4,
+   "counted": true,
+   "etf": true,
+   "metrics": {
+    "atr_pct": 0.2379587858535227,
+    "gap_pct": -0.0009746588693956907,
+    "pct_change_3": -0.2543604651162791,
+    "prior_day_range_atr": 0.405454588009502,
+    "prior_day_rvol": 0.8717371245481379,
+    "selloff_total_pct": -0.27898805340829236,
+    "pct_off_30d_high": -0.6936398925052255,
+    "pct_off_52wk_high": -0.7629022977216898,
+    "prior_close": 10.26,
+    "open": 10.25
+   }
+  },
+  {
+   "ticker": "VGAS",
+   "bucket": "bounce",
+   "cap": "Small",
+   "setup": "GapFade_strongstock",
+   "recommendation": "STRICT",
+   "score": 5,
+   "counted": false,
+   "etf": false,
+   "metrics": {
+    "atr_pct": 0.18145668693009118,
+    "gap_pct": -0.11170212765957445,
+    "pct_change_3": -0.3403508771929825,
+    "prior_day_range_atr": 2.4330288906477047,
+    "prior_day_rvol": 0.10237861654973458,
+    "selloff_total_pct": -0.34265734265734266,
+    "pct_off_30d_high": -0.47920995041413894,
+    "pct_off_52wk_high": -0.47920995041413894,
+    "prior_close": 1.88,
+    "open": 1.67
+   }
+  }
+ ]
+}
