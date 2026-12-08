@@ -373,5 +373,11 @@
  "NVDL": "ETF",
  "VGAS": "Micro",
  "SITM": "Medium",
- "QXL": "Micro"
+ "QXL": "Micro",
+ "MOD": "Medium",
+ "BAH": "Medium",
+ "CSCO": "Large",
+ "RBLX": "Medium",
+ "CMCSA": "Medium",
+ "BR": "Medium"
 }
