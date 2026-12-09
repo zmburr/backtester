@@ -5,8 +5,8 @@
   "study": "2022-01-03..2026-06-30",
   "recorded": {
    "since": "2026-07-01",
-   "sessions": 112,
-   "last": "2026-12-08"
+   "sessions": 113,
+   "last": "2026-12-09"
   }
  },
  "shrink_n": 30,
@@ -23,7 +23,7 @@
    "entry_n": 1358,
    "entry_mean_r": 0.084,
    "entry_win": 0.268,
-   "days": 1181,
+   "days": 1182,
    "day_mean_r": 0.236,
    "traded_days": 513,
    "pos_days": 204,
@@ -73,7 +73,7 @@
     "entry_n": 191,
     "entry_mean_r": 0.059,
     "entry_win": 0.257,
-    "days": 101,
+    "days": 102,
     "day_mean_r": 0.324,
     "traded_days": 58,
     "pos_days": 20,
@@ -303,13 +303,13 @@
  },
  "watchlist": {
   "normal": {
-   "n": 217,
-   "mean_r": 0.301,
-   "median_r": -0.578,
-   "win": 0.456,
-   "day_mean_r": 0.183,
-   "traded_days": 65,
-   "pos_days": 33
+   "n": 219,
+   "mean_r": 0.318,
+   "median_r": -0.504,
+   "win": 0.461,
+   "day_mean_r": 0.214,
+   "traded_days": 66,
+   "pos_days": 34
   },
   "elevated": {
    "n": 40,

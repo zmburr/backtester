@@ -1,0 +1,80 @@
+{
+ "date": "2026-12-09",
+ "session": "morning",
+ "source": "market_breadth",
+ "basis": "official open",
+ "n": 1,
+ "n_etf": 1,
+ "state": "normal",
+ "candidates": 38,
+ "priced": 38,
+ "live": {
+  "n": 1,
+  "n_etf": 1,
+  "state": "normal",
+  "band": null,
+  "basis": "open",
+  "asof": "2026-12-09T15:45:01-05:00",
+  "names": [
+   "QXL",
+   "SNXX"
+  ],
+  "relaxed": [
+   "AKAN",
+   "INV",
+   "IRE",
+   "JAGX",
+   "SNDU",
+   "SOXL"
+  ],
+  "trillium": 8,
+  "pushed": null
+ },
+ "generated_at": "2026-12-09T17:46:31-05:00",
+ "signals": [
+  {
+   "ticker": "QXL",
+   "bucket": "bounce",
+   "cap": "Small",
+   "setup": "GapFade_strongstock",
+   "recommendation": "STRICT",
+   "score": 5,
+   "counted": false,
+   "etf": false,
+   "metrics": {
+    "atr_pct": 0.3042603686635945,
+    "gap_pct": -0.045161290322580684,
+    "pct_change_3": -0.35281837160751567,
+    "prior_day_range_atr": 1.0814167468136826,
+    "prior_day_rvol": 0.29861823467147386,
+    "selloff_total_pct": -0.3673469387755102,
+    "pct_off_30d_high": -0.5441176470588235,
+    "pct_off_52wk_high": -0.5974025974025974,
+    "prior_close": 3.1,
+    "open": 2.96
+   }
+  },
+  {
+   "ticker": "SNXX",
+   "bucket": "bounce",
+   "cap": "Medium",
+   "setup": "GapFade_weakstock",
+   "recommendation": "STRICT",
+   "score": 4,
+   "counted": true,
+   "etf": true,
+   "metrics": {
+    "atr_pct": 0.09942494289228605,
+    "gap_pct": -0.04059040590405916,
+    "pct_change_3": 5.022222222222223,
+    "prior_day_range_atr": 1.4682835674168109,
+    "prior_day_rvol": 0.07734196041540553,
+    "selloff_total_pct": 0.0,
+    "pct_off_30d_high": -0.05977321221022682,
+    "pct_off_52wk_high": -0.670449271279431,
+    "prior_close": 16.26,
+    "open": 15.6
+   }
+  }
+ ]
+}
