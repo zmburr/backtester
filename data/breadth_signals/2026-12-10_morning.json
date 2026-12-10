@@ -1,0 +1,52 @@
+{
+ "date": "2026-12-10",
+ "session": "morning",
+ "source": "market_breadth",
+ "basis": "official open",
+ "n": 0,
+ "n_etf": 0,
+ "state": "normal",
+ "candidates": 9,
+ "priced": 9,
+ "live": {
+  "n": 0,
+  "n_etf": 0,
+  "state": "normal",
+  "band": null,
+  "basis": "open",
+  "asof": "2026-12-10T15:45:01-05:00",
+  "names": [
+   "QXL"
+  ],
+  "relaxed": [
+   "AKAN"
+  ],
+  "trillium": 1,
+  "pushed": null
+ },
+ "generated_at": "2026-12-10T17:46:19-05:00",
+ "signals": [
+  {
+   "ticker": "QXL",
+   "bucket": "bounce",
+   "cap": "Small",
+   "setup": "GapFade_strongstock",
+   "recommendation": "STRICT",
+   "score": 4,
+   "counted": false,
+   "etf": false,
+   "metrics": {
+    "atr_pct": 0.3259827586206897,
+    "gap_pct": -0.03448275862068969,
+    "pct_change_3": -0.33940774487471526,
+    "prior_day_range_atr": 0.7193103083514043,
+    "prior_day_rvol": 0.19602223065887875,
+    "selloff_total_pct": -0.4081632653061225,
+    "pct_off_30d_high": -0.5735294117647058,
+    "pct_off_52wk_high": -0.6233766233766235,
+    "prior_close": 2.9,
+    "open": 2.8
+   }
+  }
+ ]
+}
