@@ -1,7 +1,5 @@
 {
- "date": "2026-12-09",
- "alerted": {
-  "SOXL": 5
- },
- "brief_sent": true
+ "date": "2026-12-10",
+ "alerted": {},
+ "brief_sent": false
 }
