@@ -381,5 +381,8 @@
  "CMCSA": "Medium",
  "BR": "Medium",
  "CHWY": "Medium",
- "CIRC": "Micro"
+ "CIRC": "Micro",
+ "EVRL": "Micro",
+ "RH": "Small",
+ "FGL": "Micro"
 }
