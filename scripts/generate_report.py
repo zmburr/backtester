@@ -2556,17 +2556,8 @@ def generate_report() -> str:
         # Persist a copy of the report locally before (or even if) e-mailing
         _save_report_pdf(html_report)
 
-        # Keep the local report and signal ledger on quiet days; email only
-        # when at least one scored setup is actionable.
-        if any(r.get("rec") in ("GO", "CAUTION") for r in _ledger_rows):
-            send_email(
-                to_email="zburr@trlm.com",
-                subject="Daily Watchlist Report",
-                body=html_report,
-                is_html=True,
-            )
-        else:
-            logging.info("Daily watchlist email skipped: no GO/CAUTION setups.")
+        # No email since 12/14/2026 (the user turned it off). The local report
+        # and the signal ledger rows above are still written every run.
 
     finally:
         # Always restore original functions
@@ -2595,5 +2586,5 @@ if __name__ == "__main__":
     rep = generate_report()
     # project_choice()
     # Print plain-text fallback (strip HTML tags) if desired
-    print("Report generated, saved, and (attempted) e-mailed.")
+    print("Report generated and saved.")
     cleanup_charts()
