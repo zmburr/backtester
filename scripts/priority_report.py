@@ -37,7 +37,6 @@ from analyzers.bounce_exit_targets import (
     format_bounce_exit_targets_html,
 )
 from analyzers.setup_matcher import match_setup_for_report
-from support.config import send_email
 from support.signal_ledger import log_signals, current_session
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s – %(message)s")
@@ -2041,7 +2040,7 @@ def _send_report(html: str, go_count: int, caution_count: int, inline_images=Non
     # the signal, not just "report sent". Non-fatal.
     try:
         _SIGNAL_DIR.mkdir(parents=True, exist_ok=True)
-        tts = f"Priority report sent. {open_total} windows open."
+        tts = f"Priority report ready. {open_total} windows open."
         if top_edge is not None:
             tts += (f" Top score {top_edge['ticker']} at "
                     f"{float(top_edge['live_intensity']):.0f} out of 100. High edge.")
@@ -2051,17 +2050,8 @@ def _send_report(html: str, go_count: int, caution_count: int, inline_images=Non
     except Exception as e:
         log.debug(f"TTS line write failed (non-fatal): {e}")
 
-    try:
-        send_email(
-            to_email="zmburr@gmail.com",
-            subject=subject,
-            body=html,
-            is_html=True,
-            inline_images=inline_images,
-        )
-        print(f"Email sent: {subject}")
-    except Exception as e:
-        log.error(f"Failed to send email: {e}")
+    # No email since 12/14/2026 (the user turned it off). The run still writes the
+    # signal files the morning watcher, Method and the playbook email read.
 
 
 if __name__ == "__main__":
