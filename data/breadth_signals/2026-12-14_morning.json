@@ -1,0 +1,144 @@
+{
+ "date": "2026-12-14",
+ "session": "morning",
+ "source": "market_breadth",
+ "basis": "official open",
+ "n": 2,
+ "n_etf": 1,
+ "state": "normal",
+ "candidates": 28,
+ "priced": 28,
+ "live": {
+  "n": 2,
+  "n_etf": 1,
+  "state": "normal",
+  "band": null,
+  "basis": "open",
+  "asof": "2026-12-14T15:45:01-05:00",
+  "names": [
+   "EVRL",
+   "FAMI",
+   "FGL",
+   "IREX",
+   "RH"
+  ],
+  "relaxed": [
+   "IREN"
+  ],
+  "trillium": 7,
+  "pushed": null
+ },
+ "generated_at": "2026-12-14T17:46:38-05:00",
+ "signals": [
+  {
+   "ticker": "EVRL",
+   "bucket": "bounce",
+   "cap": "Small",
+   "setup": "GapFade_strongstock",
+   "recommendation": "STRICT",
+   "score": 5,
+   "counted": false,
+   "etf": false,
+   "metrics": {
+    "atr_pct": 1.0359760100786062,
+    "gap_pct": -0.22171158862253135,
+    "pct_change_3": -0.3059482758620689,
+    "prior_day_range_atr": 0.29062508028671996,
+    "prior_day_rvol": 0.04654343170451571,
+    "selloff_total_pct": -0.3059482758620689,
+    "pct_off_30d_high": -0.9003589108910891,
+    "pct_off_52wk_high": -0.9003589108910891,
+    "prior_close": 0.8051,
+    "open": 0.6266
+   }
+  },
+  {
+   "ticker": "FAMI",
+   "bucket": "bounce",
+   "cap": "Small",
+   "setup": "GapFade_weakstock",
+   "recommendation": "STRICT",
+   "score": 4,
+   "counted": false,
+   "etf": false,
+   "metrics": {
+    "atr_pct": 1.4297932330827068,
+    "gap_pct": -0.1293859649122807,
+    "pct_change_3": -0.8986666666666666,
+    "prior_day_range_atr": 0.24540414995946455,
+    "prior_day_rvol": 0.24515044726780513,
+    "selloff_total_pct": -0.21837504285224546,
+    "pct_off_30d_high": -0.8986666666666666,
+    "pct_off_52wk_high": -0.8986666666666666,
+    "prior_close": 0.228,
+    "open": 0.1985
+   }
+  },
+  {
+   "ticker": "FGL",
+   "bucket": "bounce",
+   "cap": "Small",
+   "setup": "GapFade_weakstock",
+   "recommendation": "STRICT",
+   "score": 4,
+   "counted": false,
+   "etf": false,
+   "metrics": {
+    "atr_pct": 0.6047038661913902,
+    "gap_pct": -0.022858139940673528,
+    "pct_change_3": -0.3022887752617482,
+    "prior_day_range_atr": 0.2660466331848038,
+    "prior_day_rvol": 0.01155933692338106,
+    "selloff_total_pct": -0.5163713080168776,
+    "pct_off_30d_high": -0.7346759259259259,
+    "pct_off_52wk_high": -0.9999590642857143,
+    "prior_close": 0.5731,
+    "open": 0.56
+   }
+  },
+  {
+   "ticker": "IREX",
+   "bucket": "bounce",
+   "cap": "Small",
+   "setup": "GapFade_weakstock",
+   "recommendation": "STRICT",
+   "score": 4,
+   "counted": true,
+   "etf": true,
+   "metrics": {
+    "atr_pct": 0.297642495377442,
+    "gap_pct": -0.009566685424873279,
+    "pct_change_3": -0.3020424194815397,
+    "prior_day_range_atr": 1.2600236334785104,
+    "prior_day_rvol": 0.14309982915293687,
+    "selloff_total_pct": -0.2514743049705139,
+    "pct_off_30d_high": -0.5296453149814717,
+    "pct_off_52wk_high": -0.9427797881596345,
+    "prior_close": 8.885,
+    "open": 8.8
+   }
+  },
+  {
+   "ticker": "RH",
+   "bucket": "bounce",
+   "cap": "Medium",
+   "setup": "GapFade_weakstock",
+   "recommendation": "STRICT",
+   "score": 4,
+   "counted": true,
+   "etf": false,
+   "metrics": {
+    "atr_pct": 0.11637615797172114,
+    "gap_pct": -0.005584858827179638,
+    "pct_change_3": -0.28290132384024924,
+    "prior_day_range_atr": 2.046228189197553,
+    "prior_day_rvol": 5.519466099429962,
+    "selloff_total_pct": -0.26750000000000007,
+    "pct_off_30d_high": -0.5841290322580646,
+    "pct_off_52wk_high": -0.7307435254803676,
+    "prior_close": 64.46,
+    "open": 64.1
+   }
+  }
+ ]
+}
