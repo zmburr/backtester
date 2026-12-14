@@ -384,5 +384,6 @@
  "CIRC": "Micro",
  "EVRL": "Micro",
  "RH": "Small",
- "FGL": "Micro"
+ "FGL": "Micro",
+ "FAMI": "Micro"
 }
