@@ -1,7 +1,5 @@
 {
- "date": "2026-12-14",
- "alerted": {
-  "FJET": 5
- },
- "brief_sent": true
+ "date": "2026-12-15",
+ "alerted": {},
+ "brief_sent": false
 }
