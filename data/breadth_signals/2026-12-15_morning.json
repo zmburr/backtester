@@ -1,0 +1,73 @@
+{
+ "date": "2026-12-15",
+ "session": "morning",
+ "source": "market_breadth",
+ "basis": "official open",
+ "n": 1,
+ "n_etf": 0,
+ "state": "normal",
+ "candidates": 26,
+ "priced": 26,
+ "live": {
+  "n": 1,
+  "n_etf": 0,
+  "state": "normal",
+  "band": null,
+  "basis": "open",
+  "asof": "2026-12-15T15:45:01-05:00",
+  "names": [
+   "SLS",
+   "YSXT"
+  ],
+  "relaxed": [],
+  "trillium": 3,
+  "pushed": null
+ },
+ "generated_at": "2026-12-15T17:46:34-05:00",
+ "signals": [
+  {
+   "ticker": "SLS",
+   "bucket": "bounce",
+   "cap": "Medium",
+   "setup": "GapFade_strongstock",
+   "recommendation": "STRICT",
+   "score": 5,
+   "counted": true,
+   "etf": false,
+   "metrics": {
+    "atr_pct": 0.10863702881364484,
+    "gap_pct": -0.0021193924408335826,
+    "pct_change_3": -0.15593321407274896,
+    "prior_day_range_atr": 1.5769069981327162,
+    "prior_day_rvol": 0.8835553468186298,
+    "selloff_total_pct": -0.18789443488238672,
+    "pct_off_30d_high": -0.4312977099236642,
+    "pct_off_52wk_high": -0.4312977099236642,
+    "prior_close": 14.155,
+    "open": 14.125
+   }
+  },
+  {
+   "ticker": "YSXT",
+   "bucket": "bounce",
+   "cap": "Small",
+   "setup": "GapFade_strongstock",
+   "recommendation": "STRICT",
+   "score": 6,
+   "counted": false,
+   "etf": false,
+   "metrics": {
+    "atr_pct": 0.6494487932159164,
+    "gap_pct": -0.2237442922374429,
+    "pct_change_3": -0.344311377245509,
+    "prior_day_range_atr": 1.3217390430944,
+    "prior_day_rvol": 3.8111594966474467,
+    "selloff_total_pct": -0.4906976744186046,
+    "pct_off_30d_high": -0.853413654618474,
+    "pct_off_52wk_high": -0.853413654618474,
+    "prior_close": 2.19,
+    "open": 1.7
+   }
+  }
+ ]
+}
