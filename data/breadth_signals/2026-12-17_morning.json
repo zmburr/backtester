@@ -1,0 +1,83 @@
+{
+ "date": "2026-12-17",
+ "session": "morning",
+ "source": "market_breadth",
+ "basis": "official open",
+ "n": 1,
+ "n_etf": 1,
+ "state": "normal",
+ "candidates": 24,
+ "priced": 24,
+ "live": {
+  "n": 1,
+  "n_etf": 1,
+  "state": "normal",
+  "band": null,
+  "basis": "open",
+  "asof": "2026-12-17T15:45:01-05:00",
+  "names": [
+   "CORD",
+   "IREZ"
+  ],
+  "relaxed": [
+   "ANDD",
+   "ANS",
+   "ANTD",
+   "ANTQ",
+   "ANTY",
+   "ANTZ",
+   "BEZ",
+   "DAMD",
+   "NBIZ"
+  ],
+  "trillium": 2,
+  "pushed": null
+ },
+ "generated_at": "2026-12-17T17:46:49-05:00",
+ "signals": [
+  {
+   "ticker": "CORD",
+   "bucket": "bounce",
+   "cap": "Small",
+   "setup": "GapFade_weakstock",
+   "recommendation": "STRICT",
+   "score": 4,
+   "counted": false,
+   "etf": true,
+   "metrics": {
+    "atr_pct": 0.2377047315741583,
+    "gap_pct": -0.11783439490445863,
+    "pct_change_3": -0.3471933471933471,
+    "prior_day_range_atr": 1.279487056796976,
+    "prior_day_rvol": 1.278200989200949,
+    "selloff_total_pct": -0.3203463203463203,
+    "pct_off_30d_high": -0.6532302595251241,
+    "pct_off_52wk_high": -0.9535124731660375,
+    "prior_close": 3.14,
+    "open": 2.77
+   }
+  },
+  {
+   "ticker": "IREZ",
+   "bucket": "bounce",
+   "cap": "Small",
+   "setup": "GapFade_strongstock",
+   "recommendation": "STRICT",
+   "score": 4,
+   "counted": true,
+   "etf": true,
+   "metrics": {
+    "atr_pct": 0.19686375571331322,
+    "gap_pct": -0.17256637168141595,
+    "pct_change_3": -0.11399276236429427,
+    "prior_day_range_atr": 1.3659569738434556,
+    "prior_day_rvol": 0.7186626042323252,
+    "selloff_total_pct": -0.08701056556867622,
+    "pct_off_30d_high": -0.48201692524682654,
+    "pct_off_52wk_high": -0.7531299890765483,
+    "prior_close": 29.38,
+    "open": 24.31
+   }
+  }
+ ]
+}
