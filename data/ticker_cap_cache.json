@@ -393,5 +393,11 @@
  "OLOX": "Micro",
  "JBL": "Medium",
  "CORD": "ETF",
- "IREZ": "ETF"
+ "IREZ": "ETF",
+ "FLEX": "Medium",
+ "KEYS": "Medium",
+ "MTSI": "Medium",
+ "MPWR": "Medium",
+ "ANET": "Large",
+ "P": "Medium"
 }
