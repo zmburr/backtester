@@ -399,5 +399,17 @@
  "MTSI": "Medium",
  "MPWR": "Medium",
  "ANET": "Large",
- "P": "Medium"
+ "P": "Medium",
+ "ANDD": "ETF",
+ "ANS": "ETF",
+ "ANSS": "ETF",
+ "ANTD": "ETF",
+ "ANTQ": "ETF",
+ "ANTY": "ETF",
+ "ANTZ": "ETF",
+ "RGTZ": "ETF",
+ "ANT": "Large",
+ "SSNC": "Medium",
+ "QNT": "Medium",
+ "AXON": "Medium"
 }
