@@ -4,5 +4,11 @@
   "session": "evening",
   "via": "push",
   "sent_at": "2026-12-07T17:00:03"
+ },
+ "reversal": {
+  "target": "2026-12-21",
+  "session": "evening",
+  "via": "push",
+  "sent_at": "2026-12-18T17:00:02"
  }
 }
