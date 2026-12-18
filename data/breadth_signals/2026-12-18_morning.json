@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-18",
+ "session": "morning",
+ "source": "market_breadth",
+ "basis": "official open",
+ "n": 0,
+ "n_etf": 0,
+ "state": "normal",
+ "candidates": 25,
+ "priced": 25,
+ "live": {
+  "n": 0,
+  "n_etf": 0,
+  "state": "normal",
+  "band": null,
+  "basis": "open",
+  "asof": "2026-12-18T15:45:01-05:00",
+  "names": [],
+  "relaxed": [
+   "ANDD",
+   "ANTD",
+   "ANTZ"
+  ],
+  "trillium": 2,
+  "pushed": null
+ },
+ "generated_at": "2026-12-18T17:46:49-05:00",
+ "signals": []
+}
