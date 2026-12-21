@@ -5,8 +5,8 @@
   "study": "2022-01-03..2026-06-30",
   "recorded": {
    "since": "2026-07-01",
-   "sessions": 120,
-   "last": "2026-12-18"
+   "sessions": 121,
+   "last": "2026-12-21"
   }
  },
  "shrink_n": 30,
@@ -88,7 +88,7 @@
    "entry_n": 401,
    "entry_mean_r": -0.031,
    "entry_win": 0.219,
-   "days": 34,
+   "days": 35,
    "day_mean_r": 0.089,
    "traded_days": 34,
    "pos_days": 13,
@@ -148,7 +148,7 @@
     "entry_n": 57,
     "entry_mean_r": -0.716,
     "entry_win": 0.105,
-    "days": 5,
+    "days": 6,
     "day_mean_r": -1.258,
     "traded_days": 5,
     "pos_days": 1,
