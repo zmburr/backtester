@@ -303,13 +303,13 @@
  },
  "watchlist": {
   "normal": {
-   "n": 228,
-   "mean_r": 0.271,
-   "median_r": -0.613,
-   "win": 0.447,
-   "day_mean_r": 0.107,
-   "traded_days": 72,
-   "pos_days": 35
+   "n": 229,
+   "mean_r": 0.284,
+   "median_r": -0.607,
+   "win": 0.45,
+   "day_mean_r": 0.148,
+   "traded_days": 73,
+   "pos_days": 36
   },
   "elevated": {
    "n": 40,
