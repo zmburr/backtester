@@ -1,0 +1,121 @@
+{
+ "date": "2026-12-28",
+ "session": "morning",
+ "source": "market_breadth",
+ "basis": "official open",
+ "n": 2,
+ "n_etf": 2,
+ "state": "normal",
+ "candidates": 15,
+ "priced": 15,
+ "live": {
+  "n": 2,
+  "n_etf": 2,
+  "state": "normal",
+  "band": null,
+  "basis": "open",
+  "asof": "2026-12-28T15:45:01-05:00",
+  "names": [
+   "ANDD",
+   "ANTD",
+   "ANTY",
+   "ANTZ"
+  ],
+  "relaxed": [
+   "DOGZ"
+  ],
+  "trillium": 0,
+  "pushed": null
+ },
+ "generated_at": "2026-12-28T17:46:22-05:00",
+ "signals": [
+  {
+   "ticker": "ANDD",
+   "bucket": "bounce",
+   "cap": "Small",
+   "setup": "GapFade_strongstock",
+   "recommendation": "STRICT",
+   "score": 4,
+   "counted": false,
+   "etf": true,
+   "metrics": {
+    "atr_pct": 0.28627830382873615,
+    "gap_pct": -0.008645533141210446,
+    "pct_change_3": -0.26170212765957446,
+    "prior_day_range_atr": 0.3422638307663544,
+    "prior_day_rvol": 1.399910552628148,
+    "selloff_total_pct": -0.23059866962305978,
+    "pct_off_30d_high": -0.8339712918660287,
+    "pct_off_52wk_high": -0.8339712918660287,
+    "prior_close": 3.47,
+    "open": 3.44
+   }
+  },
+  {
+   "ticker": "ANTD",
+   "bucket": "bounce",
+   "cap": "Small",
+   "setup": "GapFade_strongstock",
+   "recommendation": "STRICT",
+   "score": 4,
+   "counted": false,
+   "etf": true,
+   "metrics": {
+    "atr_pct": 0.2870522848909016,
+    "gap_pct": -0.005763688760806921,
+    "pct_change_3": -0.2648305084745762,
+    "prior_day_range_atr": 0.3564001434205808,
+    "prior_day_rvol": 1.9054638429257578,
+    "selloff_total_pct": -0.23314917127071824,
+    "pct_off_30d_high": -0.8338122605363986,
+    "pct_off_52wk_high": -0.8338122605363986,
+    "prior_close": 3.47,
+    "open": 3.45
+   }
+  },
+  {
+   "ticker": "ANTY",
+   "bucket": "bounce",
+   "cap": "Small",
+   "setup": "GapFade_strongstock",
+   "recommendation": "STRICT",
+   "score": 4,
+   "counted": true,
+   "etf": true,
+   "metrics": {
+    "atr_pct": 0.28415988156920796,
+    "gap_pct": -0.010362694300518067,
+    "pct_change_3": -0.25864276568501915,
+    "prior_day_range_atr": 0.34765998089780337,
+    "prior_day_rvol": 1.4529942227579717,
+    "selloff_total_pct": -0.22177419354838712,
+    "pct_off_30d_high": -0.8329968272281512,
+    "pct_off_52wk_high": -0.8329968272281512,
+    "prior_close": 5.79,
+    "open": 5.73
+   }
+  },
+  {
+   "ticker": "ANTZ",
+   "bucket": "bounce",
+   "cap": "Small",
+   "setup": "GapFade_strongstock",
+   "recommendation": "STRICT",
+   "score": 4,
+   "counted": true,
+   "etf": true,
+   "metrics": {
+    "atr_pct": 0.28736568457538997,
+    "gap_pct": -0.010398613518197507,
+    "pct_change_3": -0.26683608640406614,
+    "prior_day_range_atr": 0.33634883300162816,
+    "prior_day_rvol": 1.2458048636650367,
+    "selloff_total_pct": -0.23271276595744683,
+    "pct_off_30d_high": -0.8339568345323741,
+    "pct_off_52wk_high": -0.8339568345323741,
+    "prior_close": 5.77,
+    "open": 5.71
+   }
+  }
+ ]
+}
