@@ -416,5 +416,7 @@
  "RBRK": "Medium",
  "GM": "Medium",
  "CEG": "Medium",
- "CLF": "Medium"
+ "CLF": "Medium",
+ "GEN": "Medium",
+ "OKTA": "Medium"
 }
